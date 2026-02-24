@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keyswords" content="e-commerce web site phones ">
+    <meta name="description" content="e-commerce web site phones">
+     <link rel="shortcut icon" href="./img/logo-black.png" type="image/x-icon">
+
+    <meta name="author" content="Mahmoud Ahmed">
+    <title>AllProducts</title>
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <!-- css file -->
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+    <!-- header  -->
+    <header>
+        <div class="container top-nav">
+            <a href="./index.html" class="logo"><img src="./img/logo-black.png" alt="logo"></a>
+            <form action="" class="search">
+                <input type="search" placeholder="search for products ....">
+                <button type="submit">search</button>
+            </form>
+            <div class="cart-header">
+                <div class="icons-cart">
+                    <i class="fa-solid fa-cart-shopping" onclick="openCart()"></i>
+                    <span class="count-items">0</span>
+                </div>
+                <div class="total-price">
+                    <p>My Cart:</p>
+                    <p class="price-cart-header">$45</p>
+                </div>
+            </div>
+        </div>
+        <nav class="links container">
+            <li class="fa-solid fa-bars open-menu-bars" onclick="openSideMneu()"></li>
+            <span class="over-layer" onclick="closeMenu()"></span>
+            <ul class="links-list" id="menu">
+                <li class="logo-menu"> <img src="./img/logo-black.png" alt="logo-black"></li>
+                <li class="fa-solid fa-close tag-close" onclick="closeMenu()"></li>
+                <li><a href="./index.html" >home</a></li>
+                <li><a href="./AllProducts.html"class="active">All products</a></li>
+                <li><a href="./aboutus.html">about Us</a></li>
+                <li><a href="#contact us">contact</a></li>
+            </ul>
+            <div class="login_signup">
+                <a href="./login.html">
+                    <li class="fa-solid fa-right-to-bracket">login</li>
+                </a>
+                <a href="./signup.html">
+                    <li class="fa-solid fa-user-plus">signup</li>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <div class="cart ">
+        <div class="top-cart">
+            <h3>My cart <span><span class="count-items">0</span></span></h3>
+            <span><i class="fa-regular fa-circle-xmark " onclick="closeCart()"></i></span>
+        </div>
+        <div class="items-in-cart">
+            <div class="cart-item">
+                <img src="./img/product/product-1.jpg" alt="product">
+                <div class="content">
+                    <h4>lorem ipsum dolor sit amet consectetur adipisicing elit</h4>
+                    <p class="price-item"> price $78</p>
+                </div>
+                <button class="delete-item"><i class="fa-solid fa-trash-can"></i></button>
+            </div>
+
+            <div class="cart-item">
+                <img src="./img/product/product-2.jpg" alt="product">
+                <div class="content">
+                    <h4>lorem ipsum dolor sit amet consectetur adipisicing elit Lorem ipsum dolor sit amet consectetur
+                        adtiis quae hic corrupti minus libero officiis cumque amet ex vel.</h4>
+                    <p class="price-item">$78</p>
+                </div>
+                <button class="delete-item"><i class="fa-solid fa-trash-can"></i></button>
+            </div>
+
+
+        </div>
+        <div class="bottom-cart">
+            <div class="total">
+                <p>Cart subtotal:</p>
+                <p class="price-subtotal">$0</p>
+            </div>
+            <div class="bottom-cart last">
+                <a href="./checkout.html" class="btn-cart link">proceed to checkout</a>
+                <button class="btn-cart" onclick="closeCart()">Shop More </button>
+            </div>
+        </div>
+    </div>
+    <!-- end header -->
+
+
+    <section class="top-page">
+        <div class="container">
+            <h1>Experience the future of technology with our online store</h1>
+            <p>find everything you need in one place our topico online store offers a wide range of products and
+                services and all our products are of the highest quality</p>
+
+        </div>
+       
+    </section>
+<section class="products-page">
+     <div class="content-products">
+            <div class="container">
+                <div class="side-bar filter">
+                        <h2>Filter</h2>
+                        <div class="filter-icons">
+                            <h4>categorie</h4>
+                            <div class="content">
+                                <div class="item">
+                                    <span>Phones</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>Tablets </span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>electronics</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>Tv's</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>fashions</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>watches</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>Jewellery</span>
+                                    <input type="checkbox" >
+                                </div>
+                            </div>
+                        </div>
+                        <div class="filter-icons">
+                            <h4>Brands</h4>
+                            <div class="content">
+                                <div class="item">
+                                    <span>Apples</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>smasung glaxy </span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>sony</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>redmi</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>huawei</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>oppo</span>
+                                    <input type="checkbox" >
+                                </div>
+                                <div class="item">
+                                    <span>honor</span>
+                                    <input type="checkbox" >
+                                </div>
+                            </div>
+                        </div>
+                        <div class="filter-icons">
+                            <h4>colors</h4>
+                            <div class="content colors">
+                                
+                                <div class="item">
+                                    <span style="background-color:red;"></span>
+                                    <input type="checkbox">
+                                </div>
+                                <div class="item">
+                                    <span style="background-color:black;"></span>
+                                    <input type="checkbox">
+                                </div>
+                                <div class="item">
+                                    <span style="background-color:blue;"></span>
+                                    <input type="checkbox">
+                                </div>
+                                <div class="item">
+                                    <span style="background-color:green;"></span>
+                                    <input type="checkbox">
+                                </div>
+                                <div class="item">
+                                    <span style="background-color:gray;"></span>
+                                    <input type="checkbox">
+                                </div>
+                                <div class="item">
+                                    <span style="background-color:yellow;"></span>
+                                    <input type="checkbox">
+                                </div>
+                                <div class="item">
+                                    <span style="background-color:var(--main-color);"></span>
+                                    <input type="checkbox">
+                                </div>
+                            </div>
+                            
+                        </div>
+                </div>
+                <div class="all-products">
+                    
+                </div>
+            </div>
+        </div>
+        <div class="pageniation">
+        
+                <span class="btn-page orev"><i class="fa-solid fa-backward-step"></i></span>
+                <span class="num-page active">1</span>
+                <span class="num-page ">2</span>
+                <span class="num-page ">3</span>
+                <span class="num-page ">4</span>
+                <span class="btn-page orev"><i class="fa-solid fa-forward-step"></i></span>
+        
+        </div>
+</section>
+
+
+    <!-- start footer -->
+    <footer>
+        <div class="container">
+            <div class="top-footer">
+                <div class="arrow-up">
+
+                    <i class="fa-solid fa-caret-up"></i>
+                    <h4 class="back">back to top</h4>
+                    <i class="fa-solid fa-caret-up"></i>
+
+
+                </div>
+            </div>
+
+            <div class="bottom-footer">
+
+
+                <div class="big-row">
+                    <img src="./img/logo-white.png" alt="logo-white">
+                    <div class="hot-line">
+                        <i class="fa-solid fa-headset"></i>
+                        <div class="text" id="contact us">
+                            <h5>hot-line free 24 / 7 days</h5>
+                            <h6>(+0965) 66989078</h6>
+                        </div>
+                    </div>
+                    <p>hot-line for free receiving calls from our valued customers </p>
+                </div>
+                <div class="row">
+                    <h4>Helps & faqs</h4>
+                    <div class="links">
+                        <a href="">f.a.qs</a>
+                        <a href="">ordering tracking</a>
+                        <a href="">contacts</a>
+                        <a href="">events</a>
+                        <a href="">help center</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <h4>informations</h4>
+                    <div class="links">
+                        <a href="">popular</a>
+                        <a href="">our service</a>
+                        <a href="">your account</a>
+                        <a href="">privcy policy</a>
+                        <a href="">terms & conditions</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <h4>shipping & delivery</h4>
+                    <div class="links">
+                        <a href="">delivery informations</a>
+                        <a href="">discount</a>
+                        <a href="">payment & shipping</a>
+                        <a href="">estimed delivery time</a>
+                        <a href="">shipping guide</a>
+                    </div>
+                </div>
+            </div>
+            <div class="payment-methodes">
+                <p>copyright &copy; <span>TopIco</span> all rights reserved for <span class="year"></span></p>
+                <div class="payment-img">
+                    <img src="./img/payment-1.png" alt="payment-photo">
+                    <img src="./img/payment-2.png" alt="payment-photo">
+                    <img src="./img/payment-3.png" alt="payment-photo">
+                    <img src="./img/payment-4.png" alt="payment-photo">
+
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- end footeer -->
+    <script src="./js/main.js"></script>
+    <script src="./js/allPoroducts.js"></script>   
+
+
+</body>
+
+</html>

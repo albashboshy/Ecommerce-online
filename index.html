@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="keyswords" content="e-commerce web site phones ">
+    <meta name="description" content="e-commerce web site phones">
+    <meta name="author" content="Mahmoud Ahmed">
+    <link rel="shortcut icon" href="./img/logo-black.png" >
+    <title>Electronics-Ecommerce-Shop</title>
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <!-- css file -->
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+    <!-- header  -->
+    <header>
+        <div class="container top-nav">
+            <a href="./index.html" class="logo"><img src="./img/logo-black.png" alt="logo"></a>
+            <form action="" class="search">
+                <input type="search" placeholder="search for products ....">
+                <button type="submit">search</button>
+            </form>
+            <div class="cart-header">
+                <div class="icons-cart">
+                    <i class="fa-solid fa-cart-shopping" onclick="openCart()"></i>
+                    <span class="count-items">0</span>
+                </div>
+                <div class="total-price">
+                    <p>My Cart:</p>
+                    <p class="price-cart-header">$45</p>
+                </div>
+            </div>
+        </div>
+        <nav class="links container">
+            <li class="fa-solid fa-bars open-menu-bars" onclick="openSideMneu()"></li>
+            <span class="over-layer" onclick="closeMenu()"></span>
+            <ul class="links-list" id="menu">
+                <li class="logo-menu"> <img src="./img/logo-black.png" alt="logo-black"></li>
+                <li class="fa-solid fa-close tag-close" onclick="closeMenu()"></li>
+                <li><a href="./" class="active">home</a></li>
+                <li><a href="./AllProducts.html">All products</a></li>
+                <li><a href="./aboutus.html">about Us</a></li>
+                <li><a href="#contact us">contact</a></li>
+            </ul>
+            <div class="login_signup">
+                <a href="./login.html">
+                    <li class="fa-solid fa-right-to-bracket">login</li>
+                </a>
+                <a href="./signup.html">
+                    <li class="fa-solid fa-user-plus">signup</li>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <div class="cart ">
+        <div class="top-cart">
+            <h3>My cart <span><span class="count-items">0</span></span></h3>
+            <span><i class="fa-regular fa-circle-xmark " onclick="closeCart()"></i></span>
+        </div>
+        <div class="items-in-cart">
+            <div class="cart-item">
+                <img src="./img/product/product-1.jpg" alt="product">
+                <div class="content">
+                    <h4>lorem ipsum dolor sit amet consectetur adipisicing elit</h4>
+                    <p class="price-item"> price $78</p>
+                </div>
+                <button class="delete-item"><i class="fa-solid fa-trash-can"></i></button>
+            </div>
+
+            <div class="cart-item">
+                <img src="./img/product/product-2.jpg" alt="product">
+                <div class="content">
+                    <h4>lorem ipsum dolor sit amet consectetur adipisicing elit Lorem ipsum dolor sit amet consectetur
+                        adtiis quae hic corrupti minus libero officiis cumque amet ex vel.</h4>
+                    <p class="price-item">$78</p>
+                </div>
+                <button class="delete-item"><i class="fa-solid fa-trash-can"></i></button>
+            </div>
+
+
+        </div>
+        <div class="bottom-cart">
+            <div class="total">
+                <p>Cart subtotal:</p>
+                <p class="price-subtotal">$0</p>
+            </div>
+            <div class="bottom-cart last">
+                <a href="./checkout.html" class="btn-cart link">proceed to checkout</a>
+                <button class="btn-cart" onclick="closeCart()">Shop More </button>
+            </div>
+        </div>
+    </div>
+    <!-- end header -->
+    <!-- start slider -->
+    <section class="slider">
+        <div class="container">
+            <div class="side-bar">
+                <h2>
+                    <li class="fa-solid fa-bars"></li>Shop by category
+                </h2>
+                <a href="#">All categories</a>
+                <a href="#">best seller products</a>
+                <a href="#">new arrivals</a>
+                <a href="#">top 10 offers</a>
+                <a href="#">Mobile & tablets</a>
+                <a href="#">Electronics & digital accessories</a>
+                <a href="#">Fashion & clothings</a>
+                <a href="#">Jewellery & watches</a>
+                <a href="#">Tvs & Audio</a>
+            </div>
+            <!-- Swiper -->
+            <div class="slide-swp mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="#"><img src="./img/slider-01.jpg" alt="photo one"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#"><img src="./img/slider-02.jpg" alt="photo two"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#"><img src="./img/slider-03.jpg" alt="photo three"></a>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+    <!-- end slider -->
+    <!-- start features -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-item">
+                <img src="./img/features1.png" alt="feature-item">
+                <div class="text">
+                    <h4>Free shipping</h4>
+                    <p>Free shipping on all orders over $100</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <img src="./img/features2.png" alt="feature-item">
+                <div class="text">
+                    <h4>Free shipping</h4>
+                    <p>Free shipping on all orders over $100</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <img src="./img/features3.png" alt="feature-item">
+                <div class="text">
+                    <h4>Free shipping</h4>
+                    <p>Free shipping on all orders over $100</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <img src="./img/features4.png" alt="feature-item">
+                <div class="text">
+                    <h4>Free shipping</h4>
+                    <p>Free shipping on all orders over $100</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <img src="./img/features5.png" alt="feature-item">
+                <div class="text">
+                    <h4>Free shipping</h4>
+                    <p>Free shipping on all orders over $100</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end features -->
+    <!-- start banner -->
+    <section class="banners">
+        <div class="container">
+            <div class="banner-item">
+                <div class="glass-hover"></div>
+                <a href="#">
+                </a>
+                <img src="./img/banner/banner-1.jpg" alt="banner-item">
+
+            </div>
+            <div class="banner-item">
+                <div class="glass-hover"></div>
+                <a href="#">
+                </a>
+                <img src="./img/banner/banner-2.jpg" alt="banner-item">
+
+            </div>
+            <div class="banner-item">
+                <div class="glass-hover"></div>
+                <a href="#">
+                </a>
+                <img src="./img/banner/banner-3.jpg" alt="banner-item">
+
+            </div>
+        </div>
+    </section>
+    <!-- end banner -->
+    <!-- start slider sale -->
+    <section class="slider-sale slide">
+        <div class="container">
+            <div class="sale-section mySwiper">
+                <div class="top-slide">
+                    <h2>on Sale <span>products</span></h2>
+                </div>
+                <div class="products swiper-wrapper">
+                    <!-- <div class="product swiper-slide">
+                        <span class="sale-present">10% </span>
+                        <div class="icons-shipping">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <i class="fa-solid fa-heart"></i>
+                            <i class="fa-solid fa-share"></i>
+                        </div>
+                        <div class="img-product">
+                            <img src="./img/product/product-1.jpg" alt="product">
+                            <img class="img-hover" src="./img/product/product1.jpg" alt="">
+                        </div>
+                        <h3 class="name-product"><a href="#">product one</a></h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$222</span></p>
+                            <p class="old-price">$ 2000</p>
+                        </div>
+                    </div> -->
+
+
+
+                </div>
+
+                <div class="swiper-button-next btn-Swip"></div>
+                <div class="swiper-button-prev btn-Swip"></div>
+
+            </div>
+    </section>
+    <!-- end slider sale -->
+    <!-- banner part 2 -->
+    <section class="banners">
+        <div class="container">
+            <div class="banner-item banner-item-2">
+                <div class="glass-hover"></div>
+                <a href="#">
+                </a>
+                <img src="./img/banner/banner-4.jpg" alt="banner-item">
+
+            </div>
+            <div class="banner-item banner-item-2">
+                <div class="glass-hover"></div>
+                <a href="#">
+                </a>
+                <img src="./img/banner/banner-5.jpg" alt="banner-item">
+
+            </div>
+
+        </div>
+    </section>
+    <!-- end banner part 2-->
+    <!-- slider products part 2 -->
+    <section class="slider-sale slide-products">
+        <div class="container">
+
+            <div class="top-slide">
+                <h2>Computers & Desktops <span>products</span></h2>
+            </div>
+            <div class="slide-with-img">
+                <div class="categorie-img">
+                    <a href="#"><img src="./img/banner/banner-sm-1.jpg" alt="banner-sm"></a>
+                </div>
+                <div class="product-swip mySwiper">
+                    <div class="products other-product swiper-wrapper">
+
+                        <div class="swiper-button-next btn_Swip"></div>
+                        <div class="swiper-button-prev btn_Swip"></div>
+                    </div>
+                </div>
+
+
+    </section>
+    <!-- end slider products part 2 -->
+
+    <!-- last banner -->
+    <section class="banners">
+        <div class="container">
+            <div class="banner-item">
+                <div class="glass-hover"></div>
+                <a href="#">
+                </a>
+                <img src="./img/banner/banner-6.jpg" alt="banner-item">
+
+            </div>
+            <div class="banner-item">
+                <div class="glass-hover"></div>
+                <a href="#">
+                </a>
+                <img src="./img/banner/banner-7.jpg" alt="banner-item">
+
+            </div>
+            <div class="banner-item">
+                <div class="glass-hover"></div>
+                <a href="#">
+                </a>
+                <img src="./img/banner/banner-8.jpg" alt="banner-item">
+
+            </div>
+        </div>
+    </section>
+    <!-- end last banner -->
+    <!-- newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="text">
+                <img src="./img/icon_email.png" alt="email-photo">
+                <div class="content">
+                    <h4>signup for our newsletter</h4>
+                    <p>get e-mail updates about our latest shop and special offers</p>
+                    <h7>$40 Coupon for first shopping</h7>
+                </div>
+            </div>
+            <form action="#" class="newsletter_form">
+                <input type="e-mail" placeholder="Enter Your E-Mail Here ....">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+    <!-- end newsletter -->
+    <!-- start footer -->
+    <footer>
+        <div class="container">
+            <div class="top-footer">
+                <div class="arrow-up">
+
+                    <i class="fa-solid fa-caret-up"></i>
+                    <h4 class="back">back to top</h4>
+                    <i class="fa-solid fa-caret-up"></i>
+
+
+                </div>
+            </div>
+
+            <div class="bottom-footer">
+
+
+                <div class="big-row">
+                    <img src="./img/logo-white.png" alt="logo-white">
+                    <div class="hot-line">
+                        <i class="fa-solid fa-headset"></i>
+                        <div class="text" id="contact us">
+                            <h5>hot-line free 24/7 days</h5>
+                            <h6>(+0965) 66989078</h6>
+                        </div>
+                    </div>
+                    <p>hot-line for free receiving calls from our valued customers </p>
+                </div>
+                <div class="row">
+                    <h4>Helps & faqs</h4>
+                    <div class="links">
+                        <a href="">f.a.qs</a>
+                        <a href="">ordering tracking</a>
+                        <a href="#contact us">contacts</a>
+                        <a href="">events</a>
+                        <a href="">help center</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <h4>informations</h4>
+                    <div class="links">
+                        <a href="">popular</a>
+                        <a href="">our service</a>
+                        <a href="">your account</a>
+                        <a href="">privcy policy</a>
+                        <a href="">terms & conditions</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <h4>shipping & delivery</h4>
+                    <div class="links">
+                        <a href="">delivery informations</a>
+                        <a href="">discount</a>
+                        <a href="">payment & shipping</a>
+                        <a href="">estimed delivery time</a>
+                        <a href="">shipping guide</a>
+                    </div>
+                </div>
+            </div>
+            <div class="payment-methodes">
+                <p>copyright &copy; <span>TopIco</span> all rights reserved for <span class="year"></span></p>
+                <div class="payment-img">
+                    <img src="./img/payment-1.png" alt="payment-photo">
+                    <img src="./img/payment-2.png" alt="payment-photo">
+                    <img src="./img/payment-3.png" alt="payment-photo">
+                    <img src="./img/payment-4.png" alt="payment-photo">
+
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- end footer
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./js/swiper.js"></script>
+    <script src="./js/items.js"></script>
+    <!-- js file -->
+    <script src="./js/main.js"></script>
+
+
+
+</body>
+
+</html>

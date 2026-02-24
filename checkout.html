@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keyswords" content="e-commerce web site phones ">
+    <meta name="description" content="e-commerce web site phones">
+        <link rel="shortcut icon" href="./img/logo-black.png" type="image/x-icon">
+
+    <meta name="author" content="Mahmoud Ahmed">
+    <title>Checkout-page</title>
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <!-- css file -->
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+    <!-- header  -->
+    <header>
+        <div class="container top-nav">
+            <a href="./index.html" class="logo"><img src="./img/logo-black.png" alt="logo"></a>
+            <form action="" class="search">
+                <input type="search" placeholder="search for products ....">
+                <button type="submit">search</button>
+            </form>
+            <div class="cart-header">
+                <div class="icons-cart">
+                    <i class="fa-solid fa-cart-shopping" onclick="openCart()"></i>
+                    <span class="count-items">0</span>
+                </div>
+                <div class="total-price">
+                    <p>My Cart:</p>
+                    <p class="price-cart-header">$45</p>
+                </div>
+            </div>
+        </div>
+        <nav class="links container">
+            <li class="fa-solid fa-bars open-menu-bars" onclick="openSideMneu()"></li>
+            <span class="over-layer" onclick="closeMenu()"></span>
+            <ul class="links-list" id="menu">
+                <li class="logo-menu"> <img src="./img/logo-black.png" alt="logo-black"></li>
+                <li class="fa-solid fa-close tag-close" onclick="closeMenu()"></li>
+                <li><a href="./index.html">home</a></li>
+                <li><a href="./AllProducts.html">All products</a></li>
+                <li><a href="aboutus.html">about Us</a></li>
+                <li><a href="#contact us">contact</a></li>
+            </ul>
+            <div class="login_signup">
+                <a href="./login.html">
+                    <li class="fa-solid fa-right-to-bracket">login</li>
+                </a>
+                <a href="./signup.html">
+                    <li class="fa-solid fa-user-plus">signup</li>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <div class="cart ">
+        <div class="top-cart">
+            <h3>My cart <span><span class="count-items">0</span></span></h3>
+            <span><i class="fa-regular fa-circle-xmark " onclick="closeCart()"></i></span>
+        </div>
+        <div class="items-in-cart">
+            <div class="cart-item">
+                <img src="./img/product/product-1.jpg" alt="product">
+                <div class="content">
+                    <h4>lorem ipsum dolor sit amet consectetur adipisicing elit</h4>
+                    <p class="price-item"> price $78</p>
+                </div>
+                <button class="delete-item"><i class="fa-solid fa-trash-can"></i></button>
+            </div>
+
+            <div class="cart-item">
+                <img src="./img/product/product-2.jpg" alt="product">
+                <div class="content">
+                    <h4>lorem ipsum dolor sit amet consectetur adipisicing elit Lorem ipsum dolor sit amet consectetur
+                        adtiis quae hic corrupti minus libero officiis cumque amet ex vel.</h4>
+                    <p class="price-item">$78</p>
+                </div>
+                <button class="delete-item"><i class="fa-solid fa-trash-can"></i></button>
+            </div>
+
+
+        </div>
+        <div class="bottom-cart">
+            <div class="total">
+                <p>Cart subtotal:</p>
+                <p class="price-subtotal">$0</p>
+            </div>
+            <div class="bottom-cart last">
+                <a href="./checkout.html" class="btn-cart link">proceed to checkout</a>
+                <button class="btn-cart" onclick="closeCart()">Shop More </button>
+            </div>
+        </div>
+    </div>
+    <!-- end header -->
+<!-- start checkout -->
+ <section class="checkout">
+<div class="container">
+    <form action="#">
+        <div class="add-address">
+            <h2>delivery address</h2>
+            <div class="inputs">
+                <label for="name">Your Name</label>
+                <input type="text" placeholder="name" class="name" id="name">
+                <label for="email">Your Email</label>
+                <input type="email" placeholder="email" class="email" id="email">
+                <label for="address">Your Address</label>
+                <input type="text" placeholder="address" class="address" id="address">
+                <label for="phone">Your Phone Number</label>
+                <input type="text" placeholder="phone number" class="phone" id="phone">
+                <label for="text">Additional Information</label>
+                <input type="text" placeholder="additional information" class="info">
+            </div>
+        </div>
+        <div class="coupon">
+            <h2>coupon code</h2>
+            <div class="inputs">
+                <input type="text" placeholder="coupon code">
+                <button type="submit">apply</button>
+            </div>
+        </div>
+    </form>
+    <div class="order-summary">
+        <h2>order Summary</h2>
+        <div class="items items-checkout">
+            <!-- <div class="item-cart">
+                <img src="./img/product/product-1.jpg" alt="img">
+                <div class="content">
+                    <h4>iphone 6 one sim 3g from apple</h4>
+                    <p class="price-cart">price : <span>$78</span></p>
+                </div>
+            </div>   
+            <div class="item-cart">
+                <img src="./img/product/product-2.jpg" alt="img">
+                <div class="content">
+                    <h4>original Mobile android Dual SIM Smart Phone G3</h4>
+                    <p class="price-cart">price : <span>$60</span></p>
+                </div>
+            </div>  -->
+          
+            
+        </div>
+        <div class="total checkoutpage">
+                <p>total :</p>
+                <span class="total-checkout"> $ 0</span>
+            </div>
+            <div class="button">
+                <button>place order</button>
+            </div>
+        </div>
+        
+    </div>
+
+ </section>
+<!-- end  checkout -->
+
+
+    <!-- start footer -->
+    <footer>
+        <div class="container">
+            <div class="top-footer">
+                <div class="arrow-up">
+
+                    <i class="fa-solid fa-caret-up"></i>
+                    <h4 class="back">back to top</h4>
+                    <i class="fa-solid fa-caret-up"></i>
+
+
+                </div>
+            </div>
+
+            <div class="bottom-footer">
+
+
+                <div class="big-row">
+                    <img src="./img/logo-white.png" alt="logo-white">
+                    <div class="hot-line">
+                        <i class="fa-solid fa-headset"></i>
+                        <div class="text" id="contact us">
+                            <h5>hot-line free 24 / 7 days</h5>
+                            <h6>(+0965) 66989078</h6>
+                        </div>
+                    </div>
+                    <p>hot-line for free receiving calls from our valued customers </p>
+                </div>
+                <div class="row">
+                    <h4>Helps & faqs</h4>
+                    <div class="links">
+                        <a href="">f.a.qs</a>
+                        <a href="">ordering tracking</a>
+                        <a href="">contacts</a>
+                        <a href="">events</a>
+                        <a href="">help center</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <h4>informations</h4>
+                    <div class="links">
+                        <a href="">popular</a>
+                        <a href="">our service</a>
+                        <a href="">your account</a>
+                        <a href="">privcy policy</a>
+                        <a href="">terms & conditions</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <h4>shipping & delivery</h4>
+                    <div class="links">
+                        <a href="">delivery informations</a>
+                        <a href="">discount</a>
+                        <a href="">payment & shipping</a>
+                        <a href="">estimed delivery time</a>
+                        <a href="">shipping guide</a>
+                    </div>
+                </div>
+            </div>
+            <div class="payment-methodes">
+                <p>copyright &copy; <span>TopIco</span> all rights reserved for <span class="year"></span></p>
+                <div class="payment-img">
+                    <img src="./img/payment-1.png" alt="payment-photo">
+                    <img src="./img/payment-2.png" alt="payment-photo">
+                    <img src="./img/payment-3.png" alt="payment-photo">
+                    <img src="./img/payment-4.png" alt="payment-photo">
+
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- end footeer -->
+   
+    <script src="./js/main.js"></script>
+
+
+
+</body>
+
+</html>
