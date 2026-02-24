@@ -1821,6 +1821,9 @@ nav .links-list .logo-menu,
   .buttons-container .google {
     font-size: 0.8rem;
   }
+  .login .login-form{
+    width: 80%;
+  }
 }
 .buttons-container .apple {
   background-color: black;
@@ -1836,6 +1839,9 @@ nav .links-list .logo-menu,
   }
   .login .container {
     padding-top: 4rem;
+  }
+  .login .login-form{
+    width: 60%;
   }
 }
 /* login page end  */
